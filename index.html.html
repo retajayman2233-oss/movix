@@ -1,0 +1,217 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<>
+<meta charset="utf-8" />
+<title>Movix Cinema | Coming Soon</title>
+<title>Movix Cinema | Coming Soon</title>
+<style>
+    :root {
+        --gold: #B8892E;
+        --bright-gold: #E5C46A;
+        --ivory: #F7F1E5;
+        --charcoal: #242424;
+        --black: #080808;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        background: var(--black);
+        color: var(--ivory);
+        font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+        border-bottom: 1px solid var(--gold);
+        padding: 18px 7%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        margin: 0;
+        color: var(--bright-gold);
+        font-size: 25px;
+    }
+
+    .navbar a {
+        color: var(--ivory);
+        text-decoration: none;
+        margin-left: 18px;
+    }
+
+        .navbar a:hover {
+            color: var(--bright-gold);
+        }
+
+    .hero {
+        text-align: center;
+        padding: 50px 22px 10px;
+    }
+
+        .hero h2 {
+            color: var(--bright-gold);
+            font-size: 44px;
+            margin: 0 0 10px;
+        }
+
+    .movies {
+        max-width: 1250px;
+        margin: auto;
+        padding: 40px 22px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+    }
+
+    .card {
+        background: var(--charcoal);
+        border: 1px solid var(--gold);
+        border-radius: 14px;
+        overflow: hidden;
+    }
+
+    .poster {
+        display: block;
+        width: 100%;
+        height: 340px;
+        object-fit: cover;
+    }
+
+    .content {
+        padding: 18px;
+    }
+
+        .content h3 {
+            color: var(--bright-gold);
+            margin: 0 0 6px;
+        }
+
+    .genre {
+        color: var(--gold);
+        font-size: 13px;
+    }
+
+    .btn {
+        width: 100%;
+        background: linear-gradient(110deg, var(--gold), var(--bright-gold));
+        color: var(--black);
+        border: 0;
+        border-radius: 7px;
+        padding: 12px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+        .btn:hover {
+            filter: brightness(1.1);
+        }
+
+    @media (max-width: 1000px) {
+        .movies {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 520px) {
+        .movies {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .card {
+        transition: transform .25s, border-color .25s;
+    }
+    .desc {
+        color: var(--ivory);
+        font-size: 14px;
+        line-height: 1.5;
+        min-height: 63px;
+    }
+    .poster {
+        display: block;
+        width: 100%;
+        height: 340px;
+        object-fit: cover;
+    }
+</style>
+     </head>
+<body>
+    <header class="navbar">
+        <h1 class="logo">Movix Cinema</h1>
+        <nav>
+            <a href="#">Now Showing</a>
+            <a href="#coming">Coming Soon</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="coming">
+        <h2>Coming Soon</h2>
+        <p>Discover the movies arriving soon.</p>
+    </section>
+    <main class="movies">
+        <article class="card">
+            <img class="poster" src="enola-holmes-2.jpeg" alt="Enola Holmes 2">
+            <div class="content">
+                <h3>Enola Holmes 2</h3>
+                <p class="genre">Mystery • Adventure</p>
+                <p class="desc">A young detective takes on her first official case in Victorian London.</p>
+                <p class="release">Release: 15 Jan 2027</p>
+                <button class="btn">Remind Me</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img class="poster" src="avengers-endgame.jpeg" alt="Avengers Endgame">
+            <div class="content">
+                <h3>Avengers: Endgame</h3>
+                <p class="genre">Action • Sci-Fi</p>
+                <p class="desc">The Avengers assemble once more to undo the damage and save the universe.</p>
+                <p class="release">Release: 16 Jan 2027</p>
+                <button class="btn">Remind Me</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img class="poster" src="imaginary.jpeg" alt="Imaginary">
+            <div class="content">
+                <h3>Imaginary</h3>
+                <p class="genre">Horror • Thriller</p>
+                <p class="desc">An imaginary friend turns out to be far more dangerous than anyone expected.</p>
+                <p class="release">Release: 17 Jan 2027</p>
+                <button class="btn">Remind Me</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img class="poster" src="the-nun.jpeg" alt="The Nun">
+            <div class="content">
+                <h3>The Nun</h3>
+                <p class="genre">Horror • Mystery</p>
+                <p class="desc">A priest and a young nun uncover a terrifying secret inside a remote abbey.</p>
+                <p class="release">Release: 18 Jan 2027</p>
+                <button class="btn">Remind Me</button>
+            </div>
+        </article>
+    </main>
+    <footer>&copy; 2026 Movix Cinema. All rights reserved.</footer>
+    <script>
+        const buttons = document.querySelectorAll(".btn");
+
+        buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+        if (btn.textContent === "Remind Me") {
+        btn.textContent = "Reminder Set ✓";
+        } else {
+        btn.textContent = "Remind Me";
+        }
+        });
+        });
+    </script>
+</body>
+</html>
